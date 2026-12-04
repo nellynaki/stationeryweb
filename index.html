@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vecmorr Stationery — Tools for clearer thinking</title>
+    <meta name="description" content="Notebooks, pens, desk accessories and office supplies for students, teachers and professionals.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="logo">Vecmorr<span>Stationery</span></a>
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#about">About</a>
+            </nav>
+            <button class="cart-btn" data-cart-open aria-label="Open cart">
+                Cart <span class="badge" data-cart-count>0</span>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="tag">New desk essentials</p>
+                    <h1>Tools for clearer thoughts & focused days.</h1>
+                    <p class="lead">Premium notebooks, smooth-writing pens and desk accessories to help you capture ideas, stay organised and get more done.</p>
+                    <div class="hero-actions">
+                        <a href="shop.html" class="btn">Shop Stationery</a>
+                        <a href="#featured" class="btn btn-ghost">Explore More</a>
+                    </div>
+                </div>
+                <div class="hero-art">
+                    <div class="notebook"><div class="notebook-label"><img src="images/logo.png" alt="Vecmorr Stationery logo"></div></div>
+                    <div class="sticky"></div>
+                    <div class="pen"></div>
+                </div>
+            </div>
+        </section>
+        <section class="perks">
+            <div class="container perks-grid">
+                <div><strong>Free shipping</strong><span>On orders over GHS 200</span>
+                </div>
+                <div><strong>30-day returns</strong><span>No questions asked</span>
+                </div>
+                <div><strong>Smooth Paper</strong><span>and bleed-proof ink</span></div>
+            </div>
+        </section>
+        <section class="section" id="featured">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Bestsellers</h2>
+                    <a href="shop.html" class="link">View all →</a>
+                </div>
+                <div class="grid" id="featured-grid"></div>
+            </div>
+        </section>
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Shop by category</h2>
+                </div>
+                <div class="category-grid" id="category-grid"></div>
+            </div>
+        </section>
+        <section class="section" id="about">
+            <div class="container about">
+                <h2>About us</h2>
+                <p>Welcome to Vecmorr Stationery, your trusted destination for quality stationery, office supplies and general merchandise.<br>We believe the right supplies make every task easier, more organised and more productive. Whether you are a student, teacher, professional or business owner, we provide products for your everyday academic, office and personal needs.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Vecmorr Stationery. All rights reserved.
+            </p>
+        </div>
+    </footer>
+<div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+<div class="cart-head">
+<h2>Your cart</h2>
+<button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+</div>
+<div class="ship-bar" id="ship-bar"></div>
+<ul class="cart-items" id="cart-items"></ul>
+<div class="cart-foot">
+<div class="cart-total"><span>Total</span><strong id="cart-total">GHS 0.00</strong></div>
+<button class="btn btn-block" data-checkout>Checkout</button>
+</div>
+</aside>
+    <script src="js/product.js"></script>
+    <script src="js/home.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+
+</html>
